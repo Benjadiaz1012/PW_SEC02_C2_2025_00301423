@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>PW_Libro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="tipo.css">
+    <link rel="stylesheet" href="tipo.css">
+</head>
+<body>
+    <header>
+        <h1 id="Titulo">Libro "Lorem Ipsum"</h1>
+        <nav>
+            <button onclick="CambioTitulo()">Cambiar Título</button>
+            <button onclick="OrdenColumnas()">Reordenar Secciones</button>
+            <button onclick="CambioColor()">Cambiar Colores</button>
+            <button onclick="AgregarImagen()">Agregar Imagen al Footer</button>
+        </nav>
+    </header>
+    <main>
+        <section class="Secciones" id="ContenedorSeccion">
+            <div class="seccion">
+                <h3>London</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+            <div class="seccion">
+                <h3>Paris</h3>
+                <p>Praesent tincidunt sed tellus ut rutrum.</p>
+            </div>
+            <div class="seccion">
+                <h3>Tokyo</h3>
+                <p>Sed ut perspiciatis unde omnis iste natus error.</p>
+            </div>
+        </section>
+    </main>
+    <footer id="footer">
+        <p> Proyecto Web 2025</p>
+    </footer>
+
+    <script src="conexion.js"></script>
+</body>
+</html>
